@@ -31,6 +31,9 @@ Will affect the nearest enemy in front of the caster.
 * **VooDoo:** Causes damage over time to an enemy target
 * **Jinx:** Causes damage to an enemy target's health and stamina in exchange of your racial points. The enemy gets cursed as well
 * **GritDraw:** Causes damage to an enemy target's stamina and weakens it.
+
+***
+
 ## **Healing**
 ## **DPS**
 * **Revitalize:** Recovers health and removes weak effects
@@ -45,6 +48,9 @@ Will affect the nearest enemy in front of the caster.
 ## **Caster**
 * **Revitalize:** Recovers health and removes stunning effects
 * **GritAlly:** Provides stamina to an ally target
+
+***
+
 ## **Support**
 ## **DPS**
 * **Ferocity:** Temporarily increase damage dealt by melee attacks
