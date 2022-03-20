@@ -80,7 +80,7 @@
 
 * **DPS:** Warrior
 * **Healer:** Medic
-* *** **Tank:** Defender**
+* *** **Tank: Defender
 * **Caster:** Sorcerer
 
 ## **Vampire**
@@ -130,4 +130,4 @@
 * **DPS:** Ghoul
 * **Healer:** Macabre
 * **Tank:** Berserker
-* **Caster:** Necromancer# # 
+* **Caster:** Necromancer
