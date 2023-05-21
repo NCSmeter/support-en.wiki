@@ -56,7 +56,7 @@
 
 **Racial recovery:** Uses Gravel skill for gaining racial points.
 
-**Special skill:** Rock - Becomes temporarily invulnerable
+**Special skill:** Rock - Becomes temporarily invulnerable.
 
 **Strength:** Moderate self-healing capabilities. High resistance
 
@@ -131,3 +131,20 @@
 * **Healer:** Macabre
 * **Tank:** Berserker
 * **Caster:** Necromancer
+
+## **Goblin**
+
+![49823031578_d0d85047b1_b](https://github.com/NCSmeter/support-en/assets/95879222/30ee6554-9ae1-4199-936e-4007e91f1eba)
+
+**Racial recovery:** They use Waagh skill for recovering racial points and health in exchange of Stamina, by stealing those from their victims.
+
+**Special skill:** Barkskin - Makes them temporarily invulnerable.
+
+**Strength:** They can steal racials form others, and reduce their victims capability of self healing.
+
+**Description:** Goblins have almost universally been described as troublemakers. They are either simply tricksters and mischievous, like immature children, or malevolent, evil-doers dangerous to human beings.
+
+* **DPS:** Dargrath
+* **Healer:** Chirurgeon
+* **Tank:** Durbuluk
+* **Caster:** Shaman
