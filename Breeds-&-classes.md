@@ -47,7 +47,7 @@
 **Description:** Fae is a dangerous enemy because of it's strong healing capabilities and the way it can temporarily disable enemies
 
 * **DPS:** GreatLord
-* **Healer:** Leprechaun
+* **Healer:** Dryad
 * **Tank:** Orc
 * **Caster:** Seer
 
