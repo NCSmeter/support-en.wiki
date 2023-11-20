@@ -9,15 +9,17 @@ Regardless of the rules of each sim, which may include role play conditions in t
 For local GM's: The use of the "Revive" function is prohibited over players defeated in combat, when the combat is still in progress. The main use of this function is to revive those defeated in spars or NPC events mainly.
 Meters Lock or GM Kill are only for extreme cases where a player ignores orders to stop in an active combat, due to having violated the rules.
 
-Basic combat rules in NCS:
+Being a GM is not only a "Status" it is a job like many others like Administrators, Landlords, Contractors, Salesmen, etc. And they have to do their duties. To avoid drama in combat, at least one GM has to be flying over the players, watching everything that happens from start to finish, to ensure that the rules are being followed, and when any player does something illegal, the GM has to take care of the situation.
+
+# Basic combat rules in NCS:
 
 Players who want to participate in combat have the duty to know the current regulations of each sim. Ignorance of local rules should not be an excuse to violate them.
 
-Where there is no safe zone, all active meters are targets.
+Where there is no safe zone, **all active meters are targets**.
 
-once the Roleplay requirements for the start of the battle have been satisfied. Turning off the meter or refusing to fight is considered RP evasion.
+once the Roleplay requirements for the start of the battle have been satisfied. **Turning off the meter or refusing to fight is considered RP evasion**.
 
-During combat any defeated player can only be revived by Skill or "naturally" by time. The use of stretchers or chairs or any healing device is considered cheating, and must be left out of the current combat until it ends.
+## During combat any defeated player can only be revived by Skill or "naturally" by time. The use of beds or chairs or any healing device is considered cheating, and must be left out of the current combat until it ends.
 
 Participants in a match are prohibited from restarting meters for any reason during a match in progress. In case they did it due to disconnection, or having left the sim. They will not be able to return to the fight until 3 minutes have passed, after having announced their return.
 
