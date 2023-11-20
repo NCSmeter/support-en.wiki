@@ -19,11 +19,12 @@ Where there is no safe zone, **all active meters are targets**.
 
 once the Roleplay requirements for the start of the battle have been satisfied. **Turning off the meter or refusing to fight is considered RP evasion**.
 
-## During combat any defeated player can only be revived by Skill or "naturally" by time. The use of beds or chairs or any healing device is considered cheating, and must be left out of the current combat until it ends.
+## During combat: 
+Any defeated player can only be revived by Skill or "naturally" by time. **The use of beds or chairs or any healing device is considered cheating**, and violators must be left out of the current combat until it ends.
 
 Participants in a match are prohibited from restarting meters for any reason during a match in progress. In case they did it due to disconnection, or having left the sim. They will not be able to return to the fight until 3 minutes have passed, after having announced their return.
 
-Re-specifying race or class during combat is considered cheating.
+**Re-specifying race or class during combat is considered cheating.**
 
 Refusing to put on the ropes after being defeated and when any member of the opposing faction, having fulfilled the text role requirements, will leave the defeated player out of the fight until it ends.
 
@@ -47,7 +48,7 @@ About OOC: Insults are truly unnecessary in the game, however it is not NCS that
 
 Regarding booster accessories, whether jump, speed or followers, Griefing accessories, particle spammers or sounds, these are and should always be considered cheating.
 
-It is recommended to remove any player from combat who violates the basic regulations or cheats.
+**It is recommended to remove any player from combat who violates the basic regulations or cheats.**
 
 Discussions should not be attended to during ongoing combat, it is recommended to address problems after it has ended. GMs must act immediately to ensure a fair combat and address matters directly or generally as the case may be, and remove the player or players who do not adhere to the basic combat regulations when this is absolutely necessary. But don't get bogged down in OOC discussions. Even so, the official regulations of each sim could apply the relevant sanctions in each case.
 
