@@ -18,6 +18,7 @@ Players who want to participate in combat have the duty to know the current regu
 Where there is no safe zone, **all active meters are targets**.
 
 once the Roleplay requirements for the start of the battle have been satisfied. **Turning off the meter or refusing to fight is considered RP evasion**.
+If someone from the defensive team attacks with melee or skill while the offensive team is fulfilling the required Role Play, the fight begins without further text role play.
 
 During combat: Any defeated player can only be revived by Skill or "naturally" by time. **The use of beds or chairs or any healing device is considered cheating**, and violators must be left out of the current combat until it ends.
 
