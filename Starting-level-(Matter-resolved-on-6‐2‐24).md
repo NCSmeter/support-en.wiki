@@ -48,3 +48,6 @@ There were also a few who abstained from voting for whatever reason, so they wou
 
 ### I want to remind all the users who are members of this NCS game community that the system was not created with any other interest than having an entertaining and efficient non-profit game, and to those who feel that I have been unfair with this change I want to tell them that I have also invested more hours than anyone else in the community into the development of the system and its accessories, and also considerable financial resources to maintain and update it, and it is not my intention to harm the system or the community, but quite the opposite.
 
+
+# This issue has been resolved, giving all users the same 788,688 XP that they will receive extras to the 279,312 that were previously given to beginners, resulting in a total of 1,068,000 XP equivalent to level 110, and establishing that as of this date 2 June 2024 the starting level will always be level 110. THERE WILL BE NO FUTURE CLARIFICATIONS REGARDING THIS ON THIS PAGE OR ON ANY OTHER SITE.
+
