@@ -51,3 +51,7 @@ There were also a few who abstained from voting for whatever reason, so they wou
 
 # This issue has been resolved, giving all users the same 788,688 XP that they will receive extras to the 279,312 that were previously given to beginners, resulting in a total of 1,068,000 XP equivalent to level 110, and establishing that as of this date 2 June 2024 the starting level will always be level 110. THERE WILL BE NO FUTURE CLARIFICATIONS REGARDING THIS ON THIS PAGE OR ON ANY OTHER SITE.
 
+## My personal final comment:
+
+### The idea was only to update the starting level to level 110. This would have only made the new players start at that level instead of the previous 70 which no longer met the original intention.
+On the other hand, due to the obstinacy of some, it was decided to give the XP to all users because it seemed to whoever or those who did not agree with the adjustment, "an unfair move." The truth is I don't understand the way some people think, and I'm not going to say what I think for obvious reasons, however; In case what seemed "unfair" to you was that 110 levels suddenly appeared everywhere, now because of your stubbornness, you will see many huge levels everywhere. I got tired of explaining it to them in every possible way, but in the end they couldn't understand it, or didn't want to, for whatever reason. The result is a success as far as the starting level is concerned, and the users who were against it will learn what I was trying hard to explain, only too late. This is how all fools end.
