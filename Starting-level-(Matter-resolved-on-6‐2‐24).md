@@ -3,6 +3,8 @@
 ![Electric_Storm](https://github.com/NCSmeter/support-en/assets/95879222/d01bbe9b-9f9a-4e3d-b15f-18229b6276e1)
 ## Information about the increase to the initial level
 
+## (THE RESOLUTION OF THE MATTER HAS BEEN EXECUTED AND TERMINATED)
+
 ###  As many must know, we have been giving to the new users Level 70 as a start point, this is because the big majority of the users has grown to higher levels where where those who have just arrived join the system at level 1, but those levels between 1 and 70 make it impossible for them to immediately interact with other players, who have already been with us for a long time. It is not about giving the new ones a really competitive level when they start, something like that would be unfair to the others who have grown up with the majority without having received such a big jump. In previous years we had the same problem, so it was proposed at that time for the first time to grant Level 55 to newcomers for the same reasons, and at that same time the entire community agreed. There were even a couple of increases according to the general growth of the rest, level 65 was granted and some time later level 70 was determined.
 More than a year has passed and level 70 is still the same level for everyone who starts with us.
 
