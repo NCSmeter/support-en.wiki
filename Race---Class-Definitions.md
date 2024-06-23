@@ -1,7 +1,5 @@
 # Alien
-![Alien-DPS](https://github.com/NCSmeter/support-en/assets/95879222/58e9f193-109f-4ec2-8140-bf979048d15c)
-
-
+![Alien-DPS1](https://github.com/NCSmeter/support-en/assets/95879222/5f9c847d-3d9a-488e-857f-dcbaf7c10748)
 ***
 
 
