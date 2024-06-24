@@ -16,3 +16,23 @@
 ***
 ![Android Caster](https://github.com/NCSmeter/support-en/assets/95879222/141f4f05-aca0-4290-94e1-df0170771761)
 ***
+# Fae
+### GreatLord Default Points:
+![Fae-DPS](https://github.com/NCSmeter/support-en/assets/95879222/fb56d7d9-2ed1-4c58-8dbd-2d6e22f2c812)
+***
+![Fae-Healer](https://github.com/NCSmeter/support-en/assets/95879222/4c1d42ab-f465-4ac7-88b5-68800bdd2682)
+***
+Class: **DPS**
+* Fortitude: 20
+* Endurance: 115
+* Will: 20
+* Strength: 25
+* Intelligence: 115
+* Perception: 15
+* Hit Chance: 95%
+* Absorption: 10
+* Finesse: 15
+* Adamant: 0
+* Stenght Factor: 3.05
+* Intelligence Factor: 1.7
+* Absorption Factor: 1.5
