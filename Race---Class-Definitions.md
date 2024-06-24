@@ -22,17 +22,7 @@
 ***
 ![Fae-Healer](https://github.com/NCSmeter/support-en/assets/95879222/4c1d42ab-f465-4ac7-88b5-68800bdd2682)
 ***
-Class: **DPS**
-* Fortitude: 20
-* Endurance: 115
-* Will: 20
-* Strength: 25
-* Intelligence: 115
-* Perception: 15
-* Hit Chance: 95%
-* Absorption: 10
-* Finesse: 15
-* Adamant: 0
-* Stenght Factor: 3.05
-* Intelligence Factor: 1.7
-* Absorption Factor: 1.5
+![FaeTank](https://github.com/NCSmeter/support-en/assets/95879222/8149a480-1b4c-4592-b71c-f4d1918baf7e)
+***
+![Fae Caster2](https://github.com/NCSmeter/support-en/assets/95879222/f83c9d38-8704-4330-b636-2375acf9cf39)
+***
