@@ -20,7 +20,7 @@ Where there is no safe zone, **all active meters are targets**.
 once the Roleplay requirements for the start of the battle have been satisfied. **Turning off the meter or refusing to fight is considered RP evasion**.
 If someone from the defensive team attacks with melee or skill while the offensive team is fulfilling the required Role Play, the fight begins without further text role play.
 
-During combat: Any defeated player can only be revived by Skill or "naturally" by time. **The use of beds or chairs or any healing device is considered cheating**, and violators must be left out of the current combat until it ends.
+During combat: Any defeated player can only be revived by Skill or "naturally" by time. **The use of beds or chairs or any healing device is considered cheating**, and violators must be left out of the current combat until it ends. (Master Reset command is not to self revive in fights)
 
 Participants in a match are prohibited from restarting meters for any reason during a match in progress. In case they did it due to disconnection, or having left the sim. They will not be able to return to the fight until 3 minutes have passed, after having announced their return.
 
