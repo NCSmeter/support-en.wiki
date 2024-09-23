@@ -25,3 +25,7 @@ This is a known problem that we have been dealing with since the beginning, it i
 To definitively solve this problem, it is necessary to do a total redesign of the code for the skills, since in that script many things and many variables are handled, and it also interacts by exchanging data with other scripts in the Meter.
 
 There are other scripts in the Meter that can host and handle some of the migrated code from the skill script and thus free up space for custom settings and parameters so that we never have that problem again. This will take a lot of hours of work and testing but it will be worth it, because it will allow loading many more skills (some 50 although I don't think anyone needs that many) and will leave room to continue with some other interesting updates. So that work will be the next one I will pay attention to and I will release the update as soon as it is finished and tested.
+
+
+***
+This v1.0.9 release has a lot of interesting new features and some bug fixes. Still, we were testing it for a few hours before releasing it and it might have some flaws that we didn't notice (I didn't have much time but it was necessary to release it) that might be discovered in the coming days, in any case everything will be resolved. That's how great things are done.
