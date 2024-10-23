@@ -1,3 +1,82 @@
+### Overnight adjustments: (10-22-24)
+Dps
+
+- Ferocity  -29% damage 
+( healers still been having a hard time vs 4k hit damage 4times per second)
+
+- Choke range increase to 10 meters from 5 meters
+
+- Endure CD got reduced from 30 sec to 25 secs, stamina cost slighly reduced.
+
+- Revitalize got reduced from 30 sec to 25 sec, amount of healing slighly reduced and stamina slighly increased.
+
+- Strike CD got reduced from 8 sec to 5 sec back to normal.
+
+** Dps has been getting reduced more and more his meele damage because apparently doesnt matter how much its reduced they still are able to kill anybody so dont worry dps fellows, good dps still can kill anything in the system just not in 5 secs window stun cuz that makes the game boring for everybody else **
+---------------------------------------------------------------------------------------------------------------
+
+Tank
+
+- Adamant  +36% armor
+( Tank still been having a hard time vs 4k hit damage 4times per second, the synergy beetwen the absortion + adamant feels tankier now than before so you might want to give it a try since right now might be more worth to put some points there than full strength, if you go full strength still base on your gameplay dont be surprised if you are squishier since tank is not suppose to be another dps, still good tanks will be able to defeat any class ).
+
+- Ferocity  -30% damage.
+
+- Haze -3% damage life and stam.
+
+- Endure CD got reduced from 30 sec to 25 secs, stamine cost slighly reduced.
+
+- Revitalize got reduced from 30 sec to 25 sec, amount of healing slighly reduced and stamina slighly increased.
+
+** Fortitude scalation per points will be increased in future to improve more the tank experience **
+-----------------------------------------------------------------------------------------------------------
+
+Healers
+
+Ignite damage first hit -10%, no changes in ticks
+
+Healself +7% healing
+
+** Fortitude scalation per points will be increased in future to improve more the healer experience **
+------------------------------------------------------------------------------------------------------------
+
+Casters
+
+- Voodoo first hit damage -14%, no change in the ticks damage, stamina cost increased.
+
+- Gritdraw -20% stamina damage
+
+- Revitalize stamina cost slighly increased, stun remove effect have been removed
+( believe it or not, casters arent made to be tanks, due to the same amount of life and Will that all the clases shares in the system with the same points, casters are not that squishy as many of you could think based in the perspective of each player, may change in the future since is being worked on )
+
+
+**New skills Added**
+
+
+- Vex is a single target curse that last 20 sec if lands, CD 35 sec, damage life and stamina, cost stamina. 15 m range.
+
+
+- Nukewave is an AoE skill that damage life and stamina, applies a damage over time of 3 ticks of life damage. range 10 meters, cost a significant amount of stamina, 
+
+
+* Casters we know that some of you have been feeling weaker during team fights, sometimes even feeling your existance and damage is null thats why some of your damage skills got buffed
+
+** as casters are supposed to be squishy like another dps, keep in mind that you wont be able to stand a face to face vs dps or even vs tanks, they will win so is recommended for you to be able to run and use all your surrounding and space in the sim to use that distance as your advantage and have much more chance to win by throwing your long range skills to burn their stam or hurt they life without be exposed to recive damage and die in beetwen, that will be the difference beetwen good casters and not too experienced casters.
+
+*** Strenght factor in casters have been raised a little so now you can have the choice to do a minimum meele damage in exchange for points in strength and perception, keep in mind that if you risk ur points for this, you will lack points in other parts that will make you even more squishy, be wise in the amount of points you decide to put and make your builds ***
+
+||** Stamina scalation per points will be increased in future to improve the caster experience **||
+
+------------------------------------------------------------------------------------------------------------
+
+***IMPORTANT***
+
+** since mortal is a race right now that nobody uses, be aware that we are using mortal sorcerer currently to make some tests, so anything that you may find or notice in that class is going to be deleted at any moment and without any explanation needed**
+
+============================================================================================================
+
+
+## (10-19-24)
 Changes Overview: The changes may either be temporary or become permanent.
 
 Experimental Skills: Skills will include the word "experimental" at the end. This indicates that their strength may be adjusted based on performance during the month.
