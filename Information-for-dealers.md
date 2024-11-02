@@ -18,16 +18,20 @@ Role play XP are not cumulative! That is to say; if they are not assigned they w
 2. In order to legitimize rewarding games, Sims with DXP must also announce their event on NCS Events Official, days or hours prior to the event. 
 3. Once the DXP has started, announcing in the NCS Events Official group is optional and not mandatory.
 4. Awarding of XP for games is at the discretion of the organizers, but is subject to limits described below.
-5. Claiming Roleplay rewards requires: A complete roleplay log, with a header in the note describing the rewards to the participants, screenshots or images are optional and not required. And the maximum award limits are 5,100 XP per hour, or 85 XP per minute of roleplay for each participant. It is recommended to use criteria to award the hour of roleplay depending on the amount of lines written during the time. 
+5. Claiming Roleplay rewards requires: A complete roleplay log, with a header in the note describing the rewards to the participants, screenshots or images are optional and not required. And the maximum award limits are 5,100 XP per hour, or 85 XP per minute of roleplay for each participant. Limits are just limits but it is recommended to use criteria to award the hour of roleplay depending on the amount of lines written during the time. 
 
 ***
 
 ### AWARD LIMITS
+These are the maximum amounts allowed to reward the games described.
 * Spars Maximum Prize: 500 XP
 * Mini NPC Max Prize: 1,500 XP
 * Mazes, structures, and other games Maximum prize: 5000 XP per participant. (One round per user)
+* Roleplay Max Prize: 5,100 XP Per hour or 85 XP per minute, per player for each event log.
+* Shooting games Max Prize: 1000 XP Per kill, 5000 XP Max per player each day.
+* Teams shooting games Max prize: 5,000 XP for each round distributed among the team and no more than 1000 XP per participant in each round.
 * NPC Max Prize: 10,000 XP
-* Team fights Maximum prize: 12,000 XP for each round distributed among the team members and no more than 1000 XP per participant in each round.
+* Team fights Maximum prize: 12,000 XP for each round distributed among the team and no more than 1000 XP per participant in each round.
 * LMS Max Prize: 15,000 XP
 
 **Note: All definitions described here are subject to periodic changes!**
