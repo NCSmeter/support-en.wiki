@@ -30,6 +30,8 @@ Tariffs also help to control growth, it is worth mentioning.
 
 ***
 
+_Users should be advised to be informed that they will gain XP at all times, regardless of whether they are just camping, fighting, healthy, or defeated. The only times they will stop receiving XP is when they turn off the meter, when they exit a sim with NCS, and when they level up until they fix their profile, allocate their points, and reset the meter._
+
 # The XP quota for prizes has increased
 You will now have 50,000 XP for the monthly fee for prizes in your combat events, and another 75,000 XP for roleplay prizes, plus 50,000 XP more for combat awards for every 24 hours of DXP.
 XP for combat rewards are cumulative. That is to say, if they are not used within 30 days, they are added to the following month's XP and only expire every 180 days.
