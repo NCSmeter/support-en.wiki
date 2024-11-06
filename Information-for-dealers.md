@@ -8,6 +8,23 @@ About DXP: Starting November 1st, 2024, it will be possible to choose the XP "Ti
 * Events should be announced in the NCS Events Official group so that they can be rewarded.
 
 ***
+# DXP ACTUAL PRICING FROM 11/05/2024
+DXPs can be purchased for 24, 48 and 72 hours (When they are available for purchase)
+
+* XP TIC @ 16 IS AT L$ 208.33 PER HOUR (L$ 5,000 per 24 hours)
+* XP TIC @ 32 IS AT L$ 400 PER HOUR (L$ 9,600 per 24 hours)
+* XP TIC @ 48 IS AT L$ 575 PER HOUR (L$ 13,800 per 24 hours)
+* XP TIC @ 64 IS AT L$ 733 PER HOUR (L$ 17,600 per 24 hours)
+* XP TIC @ 92 IS AT L$ 875 PER HOUR (L$ 21,000 per 24 hours)
+* XP TIC @ 128 IS AT L$ 1,000 PER HOUR (L$ 24,000 per 24 hours)
+* XP TIC @ 256 IS AT L$ 1,108.33 PER HOUR (L$ 26,600 per 24 hours)
+
+**THIS PRICES MAY CHANGE! (to lower most likely)**
+
+As I have said from the beginning, and I will continue to say, NCS is Not a business to make a profit. Even so, it is necessary to consider some things to sustain the system and its growth. I make this clarification because every time changes and adjustments are made, I, the people who collaborate with me directly, are accused of all kinds of things, including those related to profits. (Although there is nothing wrong with that, in NCS making a profit is not the objective) The decision to offer these options to DXPs is mainly due to two reasons related to the problem of beginner levels that are mostly in a high level environment, and high levels that find it harder to level up each time. And there is one more reason, which is not as important, but it is beneficial for the system and the community to respond to the "commercial strategies" that we like or not, which seduce some users to migrate to other games on other systems that are based on profits. So a good solution was applied, really based on the first two reasons described, and it also takes into account the third one.
+In any case, if there is sufficient flow of currency. it will be applied for better ways of advertising and more benefits for the users in general as usual.
+
+***
 
 # The XP quota for prizes has increased
 You will now have 50,000 XP for the monthly fee for prizes in your combat events, and another 75,000 XP for roleplay prizes, plus 50,000 XP more for combat awards for every 24 hours of DXP.
