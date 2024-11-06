@@ -14,13 +14,13 @@ About DXP: Starting November 1st, 2024, it will be possible to choose the XP "Ti
 # DXP ACTUAL PRICING FROM 11/05/2024
 DXPs can be purchased for 24, 48 and 72 hours (When they are available for purchase)
 
-* XP TIC @ 16 IS AT L$ 208.33 PER HOUR (L$ 5,000 per 24 hours)
-* XP TIC @ 32 IS AT L$ 400 PER HOUR (L$ 9,600 per 24 hours)
-* XP TIC @ 48 IS AT L$ 575 PER HOUR (L$ 13,800 per 24 hours)
-* XP TIC @ 64 IS AT L$ 733 PER HOUR (L$ 17,600 per 24 hours)
-* XP TIC @ 92 IS AT L$ 875 PER HOUR (L$ 21,000 per 24 hours)
-* XP TIC @ 128 IS AT L$ 1,000 PER HOUR (L$ 24,000 per 24 hours)
-* XP TIC @ 256 IS AT L$ 1,108.33 PER HOUR (L$ 26,600 per 24 hours)
+* XP TIC (Standard Tic X2) @ 16 IS AT L$ 208.33 PER HOUR (L$ 5,000 per 24 hours) DXP Standard!
+* XP TIC (Standard Tic X4) @ 32 IS AT L$ 400 PER HOUR (L$ 9,600 per 24 hours)
+* XP TIC (Standard Tic X6) @ 48 IS AT L$ 575 PER HOUR (L$ 13,800 per 24 hours)
+* XP TIC (Standard Tic X8) @ 64 IS AT L$ 733 PER HOUR (L$ 17,600 per 24 hours)
+* XP TIC (Standard Tic X11.5) @ 92 IS AT L$ 875 PER HOUR (L$ 21,000 per 24 hours)
+* XP TIC (Standard Tic X16) @ 128 IS AT L$ 1,000 PER HOUR (L$ 24,000 per 24 hours)
+* XP TIC (Standard Tic X32) @ 256 IS AT L$ 1,108.33 PER HOUR (L$ 26,600 per 24 hours)
 
 **THIS PRICES MAY CHANGE! (to lower most likely)**
 
