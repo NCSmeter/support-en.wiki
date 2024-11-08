@@ -1,8 +1,8 @@
 #  Mentions of System Developers & Colaborators
 
 ***
-_I have written this page to thank all those who supported me in the creation of the system, and those who continue to do so in every way possible. I make some mentions of the main contributors, highlighting some important points about them and their contributions, and I apologize in advance if I have forgotten to mention any or if I have forgotten to include important details in these descriptions._                    
-**CREATORS AND COLLABORATORS DURING THE DEVELOPMENT OF THE SYSTEM**
+_I have written this page to thank all those who supported me in the creation of the system, **NCS continues to move forward, always moving forward** and those who continue to do so in every way possible. I make some mentions of the main contributors, highlighting some important points about them and their contributions, and **I apologize in advance if I have forgotten to mention some other contributors** or if I have forgotten to include important contributors and or details in these descriptions._                    
+**CREATORS AND COLABORATORS DURING THE DEVELOPMENT OF THE SYSTEM**
 
 * **Aguila Kubrick:** Electronics engineer, hardware developer for different industries, expert in assembly language and some others, and business owner of cutting-edge technology with quite a few patented technological products.                                                                                      
 _Aportations for the system:_                                                                             
