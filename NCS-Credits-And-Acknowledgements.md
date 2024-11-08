@@ -21,7 +21,9 @@ Developer of: The Original NCS Server code written with (JS Node) & SQL database
 * **Mikami Keng:** Friend and faithful combat game companion since my beginnings in Second Life until today and outstanding combat systems player.                                      
 _Aportations for the system:_                                                                                     
 System Beta tester colaborator, Tester for all races, classes, skills and effects, several testing over months before and after the system was launched. She knows everything about the system, even more than I do, and is always willing to help me and all the users.
-
+* **NCSArmory:** NCS Exclussive weapons creator.                                                          
+_Aportations for the system:_                                                                                              
+Weapons creation for NCS exclussivelly, Poblems solving, System hosting platform thechnical support, software tools and suites support, among other contributions. Tanks for your support!
 ***
 
 **OTHER COLABORATORS: THE "SIDE KICKS" ALWAYS AVAILABLE FOR ANY SITUATION**
@@ -34,13 +36,12 @@ Prominent Cyber Security Colaborator & Adivisor.
 
 ***
 **CONSTANT CONTRIBUTORS AND COLLABORATORS FOR SYSTEM BALANCE AND UPGRADES**                                   
-* **'THE BEAR' Kiryll:** Friend and YONKU of Boss Faction, prominent player of combat games in and out of Second Life and biggest contributor for system improovement.          
+* **'THE BEAR' Kiryll:** Friend and YONKU in Boss Faction, prominent player of combat games in and out of Second Life and biggest contributor for system improovement.          
 _Aportations for the system:_                                                      
 System Beta tester & colaborator, Skills and factors balancing for each race and class on the first months after the system was launched an up to this days, contribution with ideas for new mathematical statistical functions and operations, implementation of new skills and class differentations.
-* **'FidoFlow' DejabuFDF:**  Friend and also YONKU of Boss Faction, one of the biggest players of combat games in and out of Second Life and contributor for system improovement.                      
+* **'FidoFlow' DejabuFDF:**  Friend and also YONKU in Boss Faction, one of the biggest players of combat games in and out of Second Life and contributor for system improovement.                      
 _Aportations for the system:_                                                      
 System Beta tester & colaborator, Skills and factors balancing for each race and class on the first months after the system was launched an up to this days, contribution with ideas for skills behavior and conditions.
-
 ***
 **OTHER MENTIONS TO HIGHLIGHT**
 _I would also like to thank the main contributors, without whom NCS would never have even been possible. I am referring to the owners of the sims who provide the playing field for all of us and maintain the interest of the gaming community by frequently holding fun events, and who always give me their support within their possibilities in the face of all adversity. All very much appreciated. I will mention some of them without failing to thank those who have also supported the system in its beginnings by paying the maintenance fee for the system for the entertainment of all users, of which I am also a part._
