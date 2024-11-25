@@ -1,3 +1,164 @@
+### Overnight adjustments: (11-24-24)
+
+***
+
+CLASES Adjustments
+
+Dps
+
+
+- Wreck Tick's damage increase +20%
+    stam cost -20%
+
+- Strike damage increase +10% 
+    Stam cost -20%
+
+- Dart damage +10%
+    Stam cost - 20%
+
+- Choke -10% stam back
+    Stam cost -50%
+
+- Revitalize -10% healing
+    Stam cost -20% 
+
+- Endure Stam cost -30%
+
+----------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Tank
+
+- Knockdown health damage increase +20%.
+   Stam cost -30%.
+   Stun duration increased from 7 sec to 9 sec.
+
+- Revitalize healing increase +10%.
+   stam cost - 20%.
+
+- Adamant passive damage factor increased from 2 to 3 in the following races 
+    ( android, mortal, gargoyle ,goblin, fae )
+
+- Endure stam cost -30%
+
+- Ferocity Cooldown from 10 secs to 5 secs.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Healer
+  
+- Healself cooldown increased from 5 sec to 8 sec
+   stam cost -40% 
+
+- TeamHeal stam cost -10%
+   stam to others  -10%
+   reduced duration from 20 secs to 15 secs
+   Cooldown increased from 15 sec to 25 sec
+   Range reduced from 12 to 9.meters
+   
+- Revive cooldown increased from 2 min to 3 min
+   Stam cost +30%
+
+- Flank armor increased +20%
+   
+( The cooldown of Healself has been slightly increased. Previously, the cooldown was reduced from 10 seconds to accommodate the high burst damage that DPS classes were dealing, allowing players to survive significant melee damage. However, since DPS damage has been adjusted and reduced, this change aims to moderately reduce the frequency of self-healing to align with the current damage output and maintain balance.)
+
+ ** This adjustment is not final and may be subject to further reduction if deemed necessary in the future. **
+ 
+ 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Caster
+
+- Voodoo increase first hit damage +5%.
+
+- Vex Cooldown reduced from 35 sec to 30 sec.
+    Stam cost  -10%
+    range increased from 15 to 19 meters
+    
+- Jinx health damage increase +10%
+
+- Blowcover now do a little amount of health damage
+
+- Revitalize Cooldown reduced from 30 to 20
+     Stamina cost -10%
+     
+- Selfscreen stamina recover increased +15%
+   
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+RACES Adjustments
+
+Allien:
+
+          Abduction recovers a small portion of life and stamina.
+          
+
+Android:
+
+         Bioregen cooldown increased from 35 sec to 40 sec.
+         
+         Hook steals 1 extra racial
+
+Please note that all eight other healer races have access to their stamina recovery skill, Endurance, which can be used every 60 seconds. )
+
+
+Fae:
+
+
+         Conjure recovers a small portion of life and stamina.
+         
+
+Mortal
+
+         Punch recovers a decent portion of life and stamina.
+
+
+Gargoyle
+
+
+         Gravel recovers a small portion of life and stamina.
+
+
+Vampire:
+
+          Swoonheal cooldown reduced from 30 to 20
+          
+          Swoon recovers a decent amount of health and a little stamina
+          
+(The cooldown of this skill was reduced to address the imbalance faced by Vampire Healers compared to other races. The previous cooldown duration was overly punishing, as it required Vampire Healers to sacrifice their health for stamina recovery while being longer than the cooldown of Revitalize available to other Vampire classes. This adjustment ensures greater parity and improves the viability of Vampire Healers without disproportionately impacting their resource management mechanics.)
+
+
+Lycan: 
+
+  **New Skill added**
+        
+         -Claws is a single target skill that recover racials.
+         -Exhaust on enemy target duration 7 sec.
+         -do a decent amount of health damage.
+         -Recovers a small portion of health and a little stamina.
+         -range 10 meters
+         -range 19 meters for caster
+         -cost stamina to be used.
+
+( This skill was added because Lycan classes, especially Healer Lycans, were performing much worse compared to other races in the game. Healer Lycans had a tough time since they use their racial abilities often for support and offensive skills, but couldn’t recover them as easily as other races. This meant they ran out of racials too quickly, sometimes early in a fight, making them useless—especially against smart players who knew how to take advantage of this weakness. As a result, players usually chose other healer races over Lycan Healers.
+
+The idea behind the passive skill, where Lycans regain racials when they take damage, is to make them the best at managing their racials, turning it into a strength instead of a weakness. This will be an addtional skill on top of the passive skill.  With this change, skilled players, especially Healer Lycans, can make better use of their abilities. This also benefits other Lycan roles like Casters, Tanks, and DPS, helping them stay competitive in the game. ).
+
+
+Zombie
+
+         Rot range increase 19 meters for caster
+          Deals a high amount of health damage, recovers stamina in exchange for your own life
+
+
+Goblin
+
+         Waagh steals 2 extra racials
+         
+         
+         
+         
 ### Overnight adjustments: (10-22-24)
 Dps
 
