@@ -17,6 +17,7 @@ I've invested not only the revenue from maintaining and servicing the system its
 It wouldn't be necessary to mention my time, which is infinitely more valuable than money, to continue allowing some users to harming us all for petty, personal reasons. 
 I want to point out to all those who use doxing to harm others and the NCS community in general that they will be banned from the system for the rest of their lives, without any further consideration (they have already been tolerated far too much before). 
 I also want to point out to anyone who attempts to abuse "powers" granted by landowners or the system itself, as well as any attempt to influence/manipulate users or concessionaires.
+
 Accusing users of being "alters" of banned accounts without foundation or evidence will be considered a violation that could merit sanctions ranging from temporary to permanent bans. I repeat, the path to NCS's existence has not been easy, and malicious or paranoid individuals cannot be allowed to destroy what has taken so much effort to build.
 
 I hope I've explained myself clearly on this matter.
