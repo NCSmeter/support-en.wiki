@@ -28,6 +28,10 @@ No one, not even Linden Lab, pays attention to these matters, and therefore NCS 
 
 Using NCS groups (with the exception of NCS Free Chat in some cases) to defame users or others is grounds for immediate ban from both the groups and the system.
 
+NCS is a game for adult entertainment only and users are expected to behave accordingly.
+
+Minor disputes and arguments between users are not a matter for the game administration and are the exclusive business of the owners of sims where this occurs. The system administration does not intervene in matters that do not concern it and users will be subject to the regulations of the owners and administrators of sims respectively.
+
 I hope I've explained myself clearly on this matter.
  
 On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
