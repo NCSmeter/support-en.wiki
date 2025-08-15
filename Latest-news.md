@@ -20,6 +20,14 @@ I also want to point out to anyone who attempts to abuse "powers" granted by lan
 
 Accusing users of being "alters" of banned accounts without foundation or evidence will be considered a violation that could merit sanctions ranging from temporary to permanent bans. I repeat, the path to NCS's existence has not been easy, and malicious or paranoid individuals cannot be allowed to destroy what has taken so much effort to build.
 
+Allowing or contributing to deleted users reappearing with alters will also be punished.
+
+Harassing players over personal issues, especially if it involves relationship issues, could also lead to a ban. 
+Everyone must be responsible for their choices and behavior, as well as all the consequences. 
+No one, not even Linden Lab, pays attention to these matters, and therefore NCS will not intervene in any way in these cases.
+
+Using NCS groups (with the exception of NCS Free Chat in some cases) to defame users or others is grounds for immediate ban from both the groups and the system.
+
 I hope I've explained myself clearly on this matter.
  
 On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
