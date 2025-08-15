@@ -24,7 +24,7 @@ Allowing or contributing to deleted users reappearing with alters will also be p
 
 Harassing players over personal issues, especially if it involves relationship issues, could also lead to a ban. 
 Everyone must be responsible for their choices and behavior, as well as all the consequences. 
-No one, not even Linden Lab, pays attention to these matters, and therefore NCS will not intervene in any way in these cases.
+No one, not even Linden Lab, pays attention to these matters, and therefore NCS will not intervene in any way in these cases unless there is clear irrefutable evidence of Doxing.
 
 Using NCS groups (with the exception of NCS Free Chat in some cases) to defame users or others is grounds for immediate ban from both the groups and the system.
 
