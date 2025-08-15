@@ -2,6 +2,10 @@ As many know, the road to our combat system, NCS from players to players, a comb
 In the beginning, we had to deal with threats and harassment from other operators of similar systems, collaborators "giddy" with power and success who turned against the community and the system itself. 
 Ambitious people, unfounded hatred, jealousy, gossip, lies, power hungry users and many other difficulties such as cyber attacks on the server and database, dishonest distribution of the code (which had no negative effect due to the encryption methods applied before and after the release) and all kinds of attempts and conspiracies inside and outside the platform not to mention the obligations of real life, something that no one can avoid.
 
+* For those who falsely accused me of "violating their legal rights," it was necessary to use my lawyers to resolve the matter, which was very easy because the person threatening me was lying and ended up begging me to drop the matter. Although that is not what he tells others around him and he still continues lying to everyone about the same thing, things that do not concern me.
+
+* For the problem of cyber attacks, I had to suspend the service for a little over a week to protect the code against all types of attacks from inside and outside, with changes to the encryption keys within Secondlife, replacement of all items and accessories that had already been purchased by users and many other things, and together with the collaboration of expert personnel from Microsoft and the University of Panama, who besides being great friends of mine, are also my partners in my real-world businesses.
+
 After the past four years as a developer and owner of the system, I've learned many things I would never have even considered before, and that's the people factor.
  
 Here on this platform we all share (SecondLife), similar to what happens in the real world, there are all kinds of criteria, attitudes, preferences, and opinions that have to be dealt with in one way or another. 
