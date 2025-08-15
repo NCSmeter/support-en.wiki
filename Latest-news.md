@@ -40,6 +40,7 @@ Those who take the status of GM for the direction of the game are appreciated, b
 I hope I've explained myself clearly on this matter.
  
 On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
+More races, more new effects, animations, sounds, and features. New custom weapons and more updates are almost ready to be released soon, and as always, no lag, no bugs, and a system that responds to touch in any scenario.
 
 Sincerely: Your friend Aguila Kubrick. 
 NCS creator and system administrator.
