@@ -6,6 +6,8 @@ Ambitious people, unfounded hatred, jealousy, gossip, lies, power hungry users a
 
 * For the problem of cyber attacks, I had to suspend the service for a little over a week to protect the code against all types of attacks from inside and outside, with changes to the encryption keys within Secondlife, replacement of all items and accessories that had already been purchased by users and many other things, and together with the collaboration of expert personnel from Microsoft and the University of Panama, who besides being great friends of mine, are also my partners in my real-world businesses. Who instantly and professionally provided me with the code that protected the server against all kinds of attacks the moment I decided to call them.
 
+* The NCS server and database are hosted on a very high-performance professional paid service, and those who ensure its integrity and security are the same ones who provide security to the World Bank and the International Monetary Fund and other banks and governments around the world.
+
 After the past four years as a developer and owner of the system, I've learned many things I would never have even considered before, and that's the people factor.
  
 Here on this platform we all share (SecondLife), similar to what happens in the real world, there are all kinds of criteria, attitudes, preferences, and opinions that have to be dealt with in one way or another. 
