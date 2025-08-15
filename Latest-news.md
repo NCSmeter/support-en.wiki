@@ -1,0 +1,21 @@
+As many know, the road to our combat system, NCS from players to players, a combat system not based on profits, was never easy. 
+In the beginning, we had to deal with threats and harassment from other operators of similar systems, collaborators "giddy" with power and success who turned against the community and the system itself. 
+Ambitious people, unfounded hatred, jealousy, gossip, lies, power hungry users and many other difficulties such as cyber attacks on the server and database, dishonest distribution of the code (which had no negative effect due to the encryption methods applied before and after the release) and all kinds of attempts and conspiracies inside and outside the platform not to mention the obligations of real life, something that no one can avoid.
+
+After the past four years as a developer and owner of the system, I've learned many things I would never have even considered before, and that's the people factor.
+ 
+Here on this platform we all share (SecondLife), similar to what happens in the real world, there are all kinds of criteria, attitudes, preferences, and opinions that have to be dealt with in one way or another. 
+What I want to explain today is basically the hatred and paranoia some users feel toward others, which arises for various reasons. 
+I am no one to judge what users do, basically my job and responsibility as a developer and administrator of the game is to provide the best system I can make for everyone's entertainment, however it is not possible to maintain peace and unity when there are people causing moral damage that ends with the disintegration of the community itself.
+
+It's difficult to maintain unity and growth without applying strict rules in some cases, and for that reason, my initial policy of not banning users has been outdated for some time now. 
+I've invested not only the revenue from maintaining and servicing the system itself for the benefit of everyone, but also real money in amounts that would surely be considered "sinful" to some users. In any case, I do it with pleasure and I'm not worried about it at all. 
+It wouldn't be necessary to mention my time, which is infinitely more valuable than money, to continue allowing some users to harming us all for petty, personal reasons. 
+I want to point out to all those who use doxing to harm others and the NCS community in general that they will be banned from the system for the rest of their lives, without any further consideration (they have already been tolerated far too much before). 
+I also want to point out to anyone who attempts to abuse "powers" granted by landowners or the system itself, as well as any attempt to influence/manipulate users or concessionaires.
+
+I hope I've explained myself clearly on this matter.
+ 
+On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
+
+Sincerely: Your friend Aguila Kubrick. Creator and system administrator.
