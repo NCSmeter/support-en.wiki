@@ -18,4 +18,5 @@ I hope I've explained myself clearly on this matter.
  
 On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
 
-Sincerely: Your friend Aguila Kubrick. Creator and system administrator.
+Sincerely: Your friend Aguila Kubrick. 
+NCS creator and system administrator.
