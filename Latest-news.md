@@ -34,6 +34,9 @@ Minor disputes and arguments between users are not a matter for the game adminis
 
 Recently, harmful individuals who cause moral harm to users have been removed from the system, in some cases even causing them to leave the system or even the Second Life platform. This generally leads to the disintegration of clans and families and often the loss of the Sims we all play in. For this reason, it has been decided to permanently remove anyone found guilty of doxing, without exception or future hearings.
 
+GM Status and system tools such as the NCS Bridge, the GM menu tools and the system itself are only for control and assistance and are not weapons of revenge, abuse of power will also be punished in some way such as being banned from serving as a GM in the future or others.
+Those who take the status of GM for the direction of the game are appreciated, but I want to warn those who believe that being a GM will give them some special power, that is not the case and the only thing that could happen to them is receiving some sanction.
+
 I hope I've explained myself clearly on this matter.
  
 On the other hand, we are about to have major improvements and innovations for everyone to enjoy soon, and I hope you all welcome them.
